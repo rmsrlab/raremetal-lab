@@ -89,10 +89,10 @@ a{color:#A64B22}a:hover{color:#7A3517}
 <div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 80px">
 <h2 style="margin: 0 0 24px; font-size: 26px; font-weight: 900">Gallery</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
-<figure style="margin: 0"><img src="images/gallery/photo-01.jpg" alt="2026 ISNNM conference 단체 사진"><figcaption style="margin-top: 8px; font-size: 15px"><strong>2026 ISNNM conference</strong></figcaption></figure>
-<figure style="margin: 0"><div class="photo-slot" style="width: 100%; aspect-ratio: 4 / 3; background: #E9E5DC; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #5A5F66; font-size: 14px">사진</div><figcaption style="margin-top: 8px; font-size: 15px"><strong>[행사·학회명]</strong> <span style="color: #5A5F66">[날짜]</span></figcaption></figure>
-<figure style="margin: 0"><div class="photo-slot" style="width: 100%; aspect-ratio: 4 / 3; background: #E9E5DC; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #5A5F66; font-size: 14px">사진</div><figcaption style="margin-top: 8px; font-size: 15px"><strong>[행사·학회명]</strong> <span style="color: #5A5F66">[날짜]</span></figcaption></figure>
-<figure style="margin: 0"><div class="photo-slot" style="width: 100%; aspect-ratio: 4 / 3; background: #E9E5DC; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #5A5F66; font-size: 14px">사진</div><figcaption style="margin-top: 8px; font-size: 15px"><strong>[행사·학회명]</strong> <span style="color: #5A5F66">[날짜]</span></figcaption></figure>
+<figure style="margin: 0" data-photos="images/gallery/2026-kirr-young-engineer/01.jpg, images/gallery/2026-kirr-young-engineer/02.jpg"><img src="images/gallery/2026-kirr-young-engineer/01.jpg" alt="2026 한국자원리싸이클링학회 고려아연 젊은공학자상"><figcaption style="margin-top: 8px; font-size: 15px"><strong>2026 한국자원리싸이클링학회 고려아연 젊은공학자상</strong> <span style="color: #5A5F66">2026.10</span></figcaption></figure>
+<figure style="margin: 0" data-photos="images/gallery/2026-kirr-merit-shin/01.jpg"><img src="images/gallery/2026-kirr-merit-shin/01.jpg" alt="2026 한국자원리싸이클링학회 공로상 (신재홍 박사)"><figcaption style="margin-top: 8px; font-size: 15px"><strong>2026 한국자원리싸이클링학회 공로상 (신재홍 박사)</strong> <span style="color: #5A5F66">2026.10</span></figcaption></figure>
+<figure style="margin: 0" data-photos="images/gallery/photo-01.jpg"><img src="images/gallery/photo-01.jpg" alt="2026 ISNNM conference 단체 사진"><figcaption style="margin-top: 8px; font-size: 15px"><strong>2026 ISNNM conference</strong></figcaption></figure>
+<figure style="margin: 0" data-photos="images/gallery/2025-nst-award/01.jpg, images/gallery/2025-nst-award/02.jpg"><img src="images/gallery/2025-nst-award/01.jpg" alt="2025 국가과학기술연구회 이사장 표창 (박경태 박사)"><figcaption style="margin-top: 8px; font-size: 15px"><strong>2025 국가과학기술연구회 이사장 표창 (박경태 박사)</strong> <span style="color: #5A5F66">2025.10.12</span></figcaption></figure>
 <figure style="margin: 0"><div class="photo-slot" style="width: 100%; aspect-ratio: 4 / 3; background: #E9E5DC; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #5A5F66; font-size: 14px">사진</div><figcaption style="margin-top: 8px; font-size: 15px"><strong>[행사·학회명]</strong> <span style="color: #5A5F66">[날짜]</span></figcaption></figure>
 <figure style="margin: 0"><div class="photo-slot" style="width: 100%; aspect-ratio: 4 / 3; background: #E9E5DC; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #5A5F66; font-size: 14px">사진</div><figcaption style="margin-top: 8px; font-size: 15px"><strong>[행사·학회명]</strong> <span style="color: #5A5F66">[날짜]</span></figcaption></figure>
 </div>
@@ -111,44 +111,66 @@ rows.forEach(r=>r.addEventListener('click',e=>{e.preventDefault();sel(r.dataset.
 const h=location.hash.replace('#n-','');sel(h||'recruit',false);
 }
 </script>
-<!-- 갤러리 사진 확대 보기: #gallery 안의 <img>를 누르면 크게 보입니다 -->
+<!-- 갤러리 앨범 보기: #gallery의 각 <figure>는 앨범입니다. data-photos에 사진 경로를 쉼표로 나열하면, 클릭했을 때 그 사진들을 옆으로 넘겨 볼 수 있습니다. -->
 <style>
+#gallery figure{position:relative}
 #gallery figure img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:8px;cursor:zoom-in;transition:opacity .15s}
-#gallery figure img:hover,#gallery figure img:focus-visible{opacity:.85;outline:3px solid #A64B22;outline-offset:2px}
-.lb{position:fixed;inset:0;z-index:100;background:rgba(15,17,20,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:56px 16px 24px}
+#gallery figure img:hover,#gallery figure img:focus-visible{opacity:.88;outline:3px solid #A64B22;outline-offset:2px}
+.al-badge{position:absolute;top:10px;right:10px;background:rgba(15,17,20,.75);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;pointer-events:none}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(15,17,20,.94);display:none;flex-direction:column}
 .lb.open{display:flex}
-.lb img{max-width:min(1100px,100%);max-height:calc(100vh - 160px);object-fit:contain;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
-.lb p{color:#F6F4EF;margin:14px 0 0;font-size:15px;text-align:center}
-.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;width:48px;height:48px;font-size:22px;cursor:pointer}
-.lb button:hover,.lb button:focus-visible{background:rgba(255,255,255,.28)}
-.lb .x{top:14px;right:14px}.lb .pv{left:14px;top:50%;transform:translateY(-50%)}.lb .nx{right:14px;top:50%;transform:translateY(-50%)}
-@media (max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:18px;transform:none}.lb img{max-height:calc(100vh - 200px)}}
+.lb-top{display:flex;align-items:center;gap:12px;padding:14px 16px;color:#F6F4EF}
+.lb-title{flex:1;min-width:0;font-weight:700;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-ct{color:#9AA0A6;font-size:14px;white-space:nowrap}
+.lb-track{flex:1;min-height:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.lb-track::-webkit-scrollbar{display:none}
+.lb-slide{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:0 64px}
+.lb-slide img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px}
+.lb-thumbs{display:flex;gap:8px;justify-content:center;overflow-x:auto;padding:12px 16px 16px}
+.lb-thumbs button{flex:none;width:64px;height:48px;padding:0;border:2px solid transparent;border-radius:4px;overflow:hidden;background:none;cursor:pointer;opacity:.55}
+.lb-thumbs button.on{border-color:#E8956B;opacity:1}
+.lb-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.lb button.nav,.lb button.x{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;width:48px;height:48px;font-size:22px;cursor:pointer;flex:none}
+.lb button.nav:hover,.lb button.x:hover,.lb button:focus-visible{background:rgba(255,255,255,.28)}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%)}.lb .pv{left:10px}.lb .nx{right:10px}
+@media (max-width:600px){.lb-slide{padding:0 8px}.lb .nav{display:none}}
 </style>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
-<button class="x" type="button" aria-label="닫기">✕</button>
-<button class="pv" type="button" aria-label="이전 사진">←</button>
-<img alt="">
-<p></p>
-<span style="color:#9AA0A6;font-size:13px;margin-top:6px" class="ct"></span>
-<button class="nx" type="button" aria-label="다음 사진">→</button>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 앨범 보기">
+<div class="lb-top"><span class="lb-title"></span><span class="lb-ct"></span><button class="x" type="button" aria-label="닫기">✕</button></div>
+<div class="lb-track" tabindex="-1"></div>
+<div class="lb-thumbs"></div>
+<button class="nav pv" type="button" aria-label="이전 사진">←</button>
+<button class="nav nx" type="button" aria-label="다음 사진">→</button>
 </div>
 <script>
 {
-const lb=document.getElementById('lb'),big=lb.querySelector('img'),cap=lb.querySelector('p'),ct=lb.querySelector('.ct');
-const imgs=[...document.querySelectorAll('#gallery figure img')];
-let i=0,last=null,sx=null;
-const show=n=>{i=(n+imgs.length)%imgs.length;const im=imgs[i];big.src=im.currentSrc||im.src;big.alt=im.alt;const fc=im.closest('figure').querySelector('figcaption');cap.textContent=fc?fc.textContent.trim():im.alt;ct.textContent=imgs.length>1?(i+1)+' / '+imgs.length:'';};
-const open=n=>{last=document.activeElement;show(n);lb.classList.add('open');document.body.style.overflow='hidden';lb.querySelector('.x').focus();};
-const close=()=>{lb.classList.remove('open');document.body.style.overflow='';if(last)last.focus();};
-imgs.forEach((im,n)=>{im.tabIndex=0;im.setAttribute('role','button');im.addEventListener('click',()=>open(n));im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(n);}});});
+const lb=document.getElementById('lb'),track=lb.querySelector('.lb-track'),thumbs=lb.querySelector('.lb-thumbs'),title=lb.querySelector('.lb-title'),ct=lb.querySelector('.lb-ct');
+const albums=[...document.querySelectorAll('#gallery figure')].filter(f=>f.querySelector('img')).map(f=>{
+  const cover=f.querySelector('img');
+  const list=(f.dataset.photos||'').split(',').map(s=>s.trim()).filter(Boolean);
+  const photos=list.length?list:[cover.getAttribute('src')];
+  const cap=f.querySelector('figcaption');const name=cap?cap.textContent.trim():cover.alt;
+  if(photos.length>1){const b=document.createElement('span');b.className='al-badge';b.textContent=photos.length+'장';f.appendChild(b);}
+  return {f,cover,photos,name};
+});
+let cur=null,idx=0,last=null;
+const go=(n,smooth=true)=>{if(!cur)return;idx=Math.max(0,Math.min(cur.photos.length-1,n));track.children[idx].scrollIntoView({behavior:smooth?'smooth':'auto',inline:'center',block:'nearest'});mark();};
+const mark=()=>{ct.textContent=cur.photos.length>1?(idx+1)+' / '+cur.photos.length:'';[...thumbs.children].forEach((t,i)=>t.classList.toggle('on',i===idx));const one=cur.photos.length<2;lb.querySelector('.pv').hidden=one||idx===0;lb.querySelector('.nx').hidden=one||idx===cur.photos.length-1;};
+const open=a=>{cur=a;last=document.activeElement;title.textContent=a.name;
+  track.innerHTML=a.photos.map((p,i)=>'<div class="lb-slide"><img loading="lazy" alt="'+a.name.replace(/"/g,'&quot;')+' '+(i+1)+'"></div>').join('');
+  [...track.querySelectorAll('img')].forEach((im,i)=>im.src=a.photos[i]);
+  thumbs.innerHTML=a.photos.length>1?a.photos.map((p,i)=>'<button type="button" aria-label="'+(i+1)+'번째 사진"><img alt=""></button>').join(''):'';
+  [...thumbs.querySelectorAll('img')].forEach((im,i)=>im.src=a.photos[i]);
+  [...thumbs.children].forEach((t,i)=>t.addEventListener('click',()=>go(i)));
+  lb.classList.add('open');document.body.style.overflow='hidden';idx=0;requestAnimationFrame(()=>{go(0,false);lb.querySelector('.x').focus();});};
+const close=()=>{lb.classList.remove('open');document.body.style.overflow='';track.innerHTML='';cur=null;if(last)last.focus();};
+albums.forEach(a=>{a.cover.tabIndex=0;a.cover.setAttribute('role','button');a.cover.addEventListener('click',()=>open(a));a.cover.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(a);}});});
+let t=null;track.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(!cur)return;const n=Math.round(track.scrollLeft/track.clientWidth);if(n!==idx){idx=n;mark();}},80);});
 lb.querySelector('.x').addEventListener('click',close);
-lb.querySelector('.pv').addEventListener('click',()=>show(i-1));
-lb.querySelector('.nx').addEventListener('click',()=>show(i+1));
-lb.addEventListener('click',e=>{if(e.target===lb)close();});
-document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});
-lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;},{passive:true});
-lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(i+(dx<0?1:-1));sx=null;});
-if(imgs.length<2){lb.querySelector('.pv').hidden=true;lb.querySelector('.nx').hidden=true;}
+lb.querySelector('.pv').addEventListener('click',()=>go(idx-1));
+lb.querySelector('.nx').addEventListener('click',()=>go(idx+1));
+track.addEventListener('click',e=>{if(e.target.classList.contains('lb-slide'))close();});
+document.addEventListener('keydown',e=>{if(!cur)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'){e.preventDefault();go(idx-1);}if(e.key==='ArrowRight'){e.preventDefault();go(idx+1);}});
 }
 </script>
 

@@ -38,14 +38,17 @@ GitHub Pages로 공개하는 정적 웹사이트입니다. 별도 프로그램 �
      <img src="images/pi-park.jpg" alt="박경태" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block">
      ```
 
-- **갤러리 사진 넣기 (클릭하면 크게 보임):**
-  1. `images` 폴더 안에 `gallery` 폴더를 만들어 사진을 올립니다. (예: `images/gallery/2026-conference.jpg`)
-  2. `board.html`의 Gallery에서 회색 칸 `<div class="photo-slot" ...>사진</div>`을 아래 한 줄로 바꾸고, 바로 뒤 `[행사·학회명] [날짜]`를 고칩니다.
+- **갤러리 앨범 만들기 (클릭하면 여러 장을 넘겨 봄):**
+  1. `images/gallery` 안에 행사별 폴더를 만들고 사진을 넣습니다. (예: `images/gallery/2026-isnnm/01.jpg`, `02.jpg` …) 사진은 1~2MB 이하로 줄여 넣는 게 좋습니다.
+  2. `board.html`의 Gallery에서 앨범 한 칸(`<figure ...> ... </figure>`)을 아래처럼 씁니다. `data-photos`에 넘겨 볼 사진을 쉼표로 나열하고, `<img src>`에는 표지로 쓸 사진을 넣습니다.
 
      ```html
-     <img src="images/gallery/2026-conference.jpg" alt="2026 추계 금속재료학회">
+     <figure style="margin: 0" data-photos="images/gallery/2026-isnnm/01.jpg, images/gallery/2026-isnnm/02.jpg, images/gallery/2026-isnnm/03.jpg">
+       <img src="images/gallery/2026-isnnm/01.jpg" alt="2026 ISNNM conference">
+       <figcaption style="margin-top: 8px; font-size: 15px"><strong>2026 ISNNM conference</strong></figcaption>
+     </figure>
      ```
 
-  3. 사진을 더 넣으려면 `<figure ...> ... </figure>` 한 덩어리를 복사해 붙여넣습니다. 확대 보기는 `<img>`가 있는 칸에 자동으로 적용됩니다.
+  3. 사진이 2장 이상이면 표지 오른쪽 위에 "3장"처럼 장수가 표시되고, 누르면 옆으로 넘기거나(←, →, 휴대폰은 밀기) 아래 작은 사진을 눌러 볼 수 있습니다.
 
 수정이 어렵거나 많을 때는 바꿀 내용을 Claude에게 말하면, 고친 파일을 만들어 받을 수 있습니다. 그 파일을 저장소에 다시 올리면(같은 이름으로 Upload files) 됩니다.

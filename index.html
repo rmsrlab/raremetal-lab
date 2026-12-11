@@ -35,22 +35,70 @@ a{color:#A64B22}a:hover{color:#7A3517}
 <section id="top" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 72px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 999 1 520px; min-width: 0">
 <p style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; letter-spacing: 0.08em; font-size: 13px; color: #A64B22">EXTRACTIVE METALLURGY · RECYCLING</p>
-<h1 style="margin: 0; font-size: 52px; line-height: 1.2; font-weight: 900; letter-spacing: -0.02em">희소금속 안심국가 실현을 위해<br>친환경 자원 제련/정련/재활용 <br>기술을 연구합니다</h1>
+<h1 style="margin: 0; font-size: clamp(26px, 4.6vw, 42px); line-height: 1.3; word-break: keep-all; font-weight: 900; letter-spacing: -0.02em">희소금속 안심국가 실현을 위해<br>친환경 자원 제련/정련/재활용 <br>기술을 연구합니다</h1>
 <p style="margin: 24px 0 0; font-size: 18px; color: #3E434A; max-width: 560px">폐배터리, 폐모터, 산업 폐기물에서 희토류·리튬·니켈 같은 희소금속을 회수하는 제련·리싸이클링 공정을 연구합니다. 반응 열역학과 속도론으로 공정을 설계하고, 실험실에서 산업 현장까지 연결합니다.</p>
 <div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#research" style="background: #1B1F24; color: #FFFFFF; text-decoration: none; padding: 14px 24px; border-radius: 6px; font-weight: 700">연구분야 보기</a>
 <a href="#join" style="border: 1.5px solid #1B1F24; color: #1B1F24; text-decoration: none; padding: 12.5px 24px; border-radius: 6px; font-weight: 700">대학원생 모집 안내</a>
 </div>
 </div>
-<div style="flex: 1 1 380px; min-width: 0; background: #1B1F24; color: #F6F4EF; border-radius: 12px; padding: 32px">
-<p style="margin: 0 0 20px; font-size: 13px; color: #C9C4B8; font-family: 'Space Grotesk', sans-serif; letter-spacing: 0.08em">OUR LOOP</p>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<div style="display: flex; gap: 14px; align-items: center; background: #2A2F36; border-radius: 8px; padding: 14px 16px"><span style="font-family: 'Space Grotesk', sans-serif; color: #E8956B; font-weight: 700; width: 24px">01</span><span><strong>폐자원</strong> <span style="color: #C9C4B8; font-size: 14px">폐모터 · 블랙매스 · 슬러지 · 스크랩</span></span></div>
-<div style="display: flex; gap: 14px; align-items: center; background: #2A2F36; border-radius: 8px; padding: 14px 16px"><span style="font-family: 'Space Grotesk', sans-serif; color: #E8956B; font-weight: 700; width: 24px">02</span><span><strong>분리 · 회수</strong> <span style="color: #C9C4B8; font-size: 14px">건식 · 습식 · 전해 공정</span></span></div>
-<div style="display: flex; gap: 14px; align-items: center; background: #2A2F36; border-radius: 8px; padding: 14px 16px"><span style="font-family: 'Space Grotesk', sans-serif; color: #E8956B; font-weight: 700; width: 24px">03</span><span><strong>고순도 소재</strong> <span style="color: #C9C4B8; font-size: 14px">금속 · 합금 · 화합물</span></span></div>
-<div style="display: flex; gap: 14px; align-items: center; background: #A64B22; border-radius: 8px; padding: 14px 16px"><span style="font-family: 'Space Grotesk', sans-serif; color: #FFFFFF; font-weight: 700; width: 24px">04</span><span><strong>다시 산업으로</strong> <span style="color: #FBE6DA; font-size: 14px">자석 · 배터리 · 소재 공급망</span></span></div>
+<div style="flex: 1 1 460px; min-width: 0; background: #1B1F24; color: #F6F4EF; border-radius: 12px; padding: 24px 20px 20px">
+<p style="margin: 0 0 4px 8px; font-size: 13px; color: #C9C4B8; font-family: 'Space Grotesk', sans-serif; letter-spacing: 0.08em">OUR LOOP</p>
+<style>
+.loop-flow{stroke-dasharray:6 10;animation:loopflow 1.6s linear infinite}
+@keyframes loopflow{to{stroke-dashoffset:-32}}
+.loop-list{display:none}@media (max-width:560px){.loop-svg{display:none!important}.loop-list{display:flex}}
+@media (prefers-reduced-motion:reduce){.loop-flow{animation:none}}
+</style>
+<svg class="loop-svg" viewBox="0 0 520 470" role="img" aria-label="연구 흐름: 폐자원에서 정·제련을 거쳐 고순도 소재로, 다시 첨단 산업으로 이어지는 자원 순환" style="width: 100%; height: auto; display: block; font-family: 'Noto Sans KR', sans-serif">
+<defs>
+<radialGradient id="lg-core" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#3A2A22"/><stop offset="1" stop-color="#1B1F24"/></radialGradient>
+</defs>
+<circle cx="260" cy="235" r="165" fill="none" stroke="#3A4048" stroke-width="14"/>
+<circle class="loop-flow" cx="260" cy="235" r="165" fill="none" stroke="#E8956B" stroke-width="3" stroke-linecap="round"/>
+<g fill="#E8956B">
+<path d="M-8,-7 L9,0 L-8,7 Z" transform="translate(376.7,118.3) rotate(45)"/>
+<path d="M-8,-7 L9,0 L-8,7 Z" transform="translate(376.7,351.7) rotate(135)"/>
+<path d="M-8,-7 L9,0 L-8,7 Z" transform="translate(143.3,351.7) rotate(225)"/>
+<path d="M-8,-7 L9,0 L-8,7 Z" transform="translate(143.3,118.3) rotate(315)"/>
+</g>
+<circle cx="260" cy="235" r="92" fill="url(#lg-core)" stroke="#E8956B" stroke-opacity=".45"/>
+<text x="260" y="222" text-anchor="middle" fill="#FFFFFF" font-size="25" font-weight="900">희소금속</text>
+<text x="260" y="253" text-anchor="middle" fill="#FFFFFF" font-size="25" font-weight="900">정·제련</text>
+<text x="260" y="280" text-anchor="middle" fill="#E8956B" font-size="12" font-family="'Space Grotesk', sans-serif" letter-spacing="1.5">CIRCULAR METALLURGY</text>
+<g>
+<rect x="165" y="28" width="190" height="78" rx="12" fill="#2A2F36" stroke="#4A515A"/>
+<text x="260" y="56" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700"><tspan fill="#E8956B" font-family="'Space Grotesk', sans-serif">01</tspan>  폐자원</text>
+<text x="260" y="78" text-anchor="middle" fill="#C9C4B8" font-size="12">폐모터 · 폐배터리</text>
+<text x="260" y="95" text-anchor="middle" fill="#C9C4B8" font-size="12">금속 스크랩 · 도금 슬러지</text>
+</g>
+<g>
+<rect x="322" y="196" width="190" height="78" rx="12" fill="#2A2F36" stroke="#4A515A"/>
+<text x="417" y="224" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700"><tspan fill="#E8956B" font-family="'Space Grotesk', sans-serif">02</tspan>  정·제련</text>
+<text x="417" y="246" text-anchor="middle" fill="#C9C4B8" font-size="12">건식 · 습식 · 용융염 전해</text>
+<text x="417" y="263" text-anchor="middle" fill="#C9C4B8" font-size="12">전자빔 정련</text>
+</g>
+<g>
+<rect x="165" y="364" width="190" height="78" rx="12" fill="#2A2F36" stroke="#4A515A"/>
+<text x="260" y="392" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700"><tspan fill="#E8956B" font-family="'Space Grotesk', sans-serif">03</tspan>  고순도 소재</text>
+<text x="260" y="414" text-anchor="middle" fill="#C9C4B8" font-size="12">Nd · Li · Ni · Ta · W</text>
+<text x="260" y="431" text-anchor="middle" fill="#C9C4B8" font-size="12">금속 · 합금 · 화합물</text>
+</g>
+<g>
+<rect x="8" y="196" width="190" height="78" rx="12" fill="#A64B22"/>
+<text x="103" y="224" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700"><tspan font-family="'Space Grotesk', sans-serif">04</tspan>  다시 산업으로</text>
+<text x="103" y="246" text-anchor="middle" fill="#FBE6DA" font-size="12">영구자석 · 이차전지</text>
+<text x="103" y="263" text-anchor="middle" fill="#FBE6DA" font-size="12">반도체 · 첨단 소재</text>
+</g>
+</svg>
+<div class="loop-list" style="flex-direction: column; gap: 10px; margin-top: 12px">
+<div style="display: flex; gap: 14px; align-items: center; background: #2A2F36; border-radius: 8px; padding: 14px 16px"><span style="font-family: 'Space Grotesk', sans-serif; color: #E8956B; font-weight: 700; width: 24px">01</span><span><strong>폐자원</strong> <span style="color: #C9C4B8; font-size: 14px">폐모터 · 폐배터리 · 금속 스크랩 · 도금 슬러지</span></span></div>
+<div style="display: flex; gap: 14px; align-items: center; background: #2A2F36; border-radius: 8px; padding: 14px 16px"><span style="font-family: 'Space Grotesk', sans-serif; color: #E8956B; font-weight: 700; width: 24px">02</span><span><strong>정·제련</strong> <span style="color: #C9C4B8; font-size: 14px">건식 · 습식 · 용융염 전해 · 전자빔 정련</span></span></div>
+<div style="display: flex; gap: 14px; align-items: center; background: #2A2F36; border-radius: 8px; padding: 14px 16px"><span style="font-family: 'Space Grotesk', sans-serif; color: #E8956B; font-weight: 700; width: 24px">03</span><span><strong>고순도 소재</strong> <span style="color: #C9C4B8; font-size: 14px">Nd · Li · Ni · Ta · W</span></span></div>
+<div style="display: flex; gap: 14px; align-items: center; background: #A64B22; border-radius: 8px; padding: 14px 16px"><span style="font-family: 'Space Grotesk', sans-serif; color: #FFFFFF; font-weight: 700; width: 24px">04</span><span><strong>다시 산업으로</strong> <span style="color: #FBE6DA; font-size: 14px">영구자석 · 이차전지 · 반도체</span></span></div>
 </div>
 </div>
+
 </section>
 
 <section id="research" style="background: #FFFFFF; border-top: 1px solid #DDD8CD; border-bottom: 1px solid #DDD8CD">
@@ -85,6 +133,27 @@ a{color:#A64B22}a:hover{color:#7A3517}
 </article>
 </div>
 <a href="research.html" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 28px; font-weight: 700; text-decoration: none">연구분야 자세히 보기 →</a>
+</div>
+</section>
+<section id="highlights" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 0">
+<style>.hl-card{transition:transform .15s,box-shadow .15s}.hl-card:hover,.hl-card:focus-visible{transform:translateY(-3px);box-shadow:0 8px 24px rgba(27,31,36,.12)}@media (prefers-reduced-motion:reduce){.hl-card{transition:none}}</style>
+<p style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; letter-spacing: 0.08em; font-size: 13px; color: #A64B22">HIGHLIGHTS</p>
+<h2 style="margin: 0 0 12px; font-size: clamp(26px, 4vw, 36px); line-height: 1.3; font-weight: 900">대표 연구 성과</h2>
+<p style="margin: 0 0 32px; color: #3E434A; max-width: 680px">실험실에서 시작한 기술이 기업 기술이전과 공급망 자립으로 이어진 사례입니다.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<a class="hl-card" href="research.html#case-rare-earth" style="display: flex; flex-direction: column; text-decoration: none; color: #1B1F24; background: #FFFFFF; border: 1px solid #DDD8CD; border-radius: 12px; overflow: hidden">
+<span style="display: block; aspect-ratio: 16 / 10; background: #FFFFFF; border-bottom: 1px solid #E4E0D6; overflow: hidden"><img src="images/case1-rare-earth.jpg" alt="폐모터에서 희토류 금속까지, 일관 공정 기술 흐름도" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: left center; display: block"></span>
+<span style="display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #A64B22">CASE 01 · 희토류 재활용</span><strong style="font-size: 17px; line-height: 1.45">폐모터에서 희토류 금속까지, 일관 공정 기술</strong><span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 700; color: #A64B22">자세히 보기 →</span></span>
+</a><a class="hl-card" href="research.html#case-tantalum" style="display: flex; flex-direction: column; text-decoration: none; color: #1B1F24; background: #FFFFFF; border: 1px solid #DDD8CD; border-radius: 12px; overflow: hidden">
+<span style="display: block; aspect-ratio: 16 / 10; background: #FFFFFF; border-bottom: 1px solid #E4E0D6; overflow: hidden"><img src="images/case2-tantalum.jpg" alt="국내 최초 탄탈륨 소재·부품 일관공정 흐름도" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: left center; display: block"></span>
+<span style="display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #A64B22">CASE 02 · 고부가가치화</span><strong style="font-size: 17px; line-height: 1.45">국내 최초 탄탈륨 소재·부품 일관공정</strong><span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 700; color: #A64B22">자세히 보기 →</span></span>
+</a><a class="hl-card" href="research.html#case-tungsten" style="display: flex; flex-direction: column; text-decoration: none; color: #1B1F24; background: #FFFFFF; border: 1px solid #DDD8CD; border-radius: 12px; overflow: hidden">
+<span style="display: block; aspect-ratio: 16 / 10; background: #FFFFFF; border-bottom: 1px solid #E4E0D6; overflow: hidden"><img src="images/case3-tungsten.jpg" alt="한국형 텅스텐 전주기 국산화 기술 흐름도" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: left center; display: block"></span>
+<span style="display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #A64B22">CASE 03 · 자원안보 핵심광물</span><strong style="font-size: 17px; line-height: 1.45">한국형 텅스텐 전주기 국산화 기술</strong><span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 700; color: #A64B22">자세히 보기 →</span></span>
+</a><a class="hl-card" href="research.html#case-lithium" style="display: flex; flex-direction: column; text-decoration: none; color: #1B1F24; background: #FFFFFF; border: 1px solid #DDD8CD; border-radius: 12px; overflow: hidden">
+<span style="display: block; aspect-ratio: 16 / 10; background: #FFFFFF; border-bottom: 1px solid #E4E0D6; overflow: hidden"><img src="images/case4-lithium.jpg" alt="산 폐수 제로, 건식 리튬 선(先)회수 기술 흐름도" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: left center; display: block"></span>
+<span style="display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #A64B22">CASE 04 · 폐배터리 재활용</span><strong style="font-size: 17px; line-height: 1.45">산 폐수 제로, 건식 리튬 선(先)회수 기술</strong><span style="margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 700; color: #A64B22">자세히 보기 →</span></span>
+</a>
 </div>
 </section>
 <section id="platform" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px">

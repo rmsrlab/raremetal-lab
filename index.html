@@ -7,7 +7,7 @@
 <title>고순도 희소금속 소재 연구실</title>
 <meta name="description" content="고순도 희소금속 소재 연구실 — 희소금속 제련·정련 및 자원 순환 기술 연구">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
-<style>
+<style>.af-modal{position:fixed;inset:0;z-index:1000;background:rgba(15,18,22,.62);display:flex;align-items:flex-start;justify-content:center;padding:40px 16px;overflow-y:auto}.af-modal[hidden]{display:none}.af-panel{position:relative;background:#fff;color:#1B1F24;font-family:"Noto Sans KR",sans-serif;max-width:640px;width:100%;border-radius:14px;padding:32px 32px 28px;box-shadow:0 24px 60px rgba(0,0,0,.25);box-sizing:border-box}.af-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border:0;background:#F6F4EF;border-radius:999px;font-size:24px;cursor:pointer;color:#1B1F24}.af-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}.af-row{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.af-grid .af-row{margin-bottom:0}.af-lab{font-size:14px;font-weight:700}.af-lab b,.af-panel b{color:#A64B22}.af-panel input:not([type=checkbox]):not([type=radio]),.af-panel textarea{font:inherit;font-size:15px;padding:10px 12px;border:1px solid #CFC9BD;border-radius:6px;background:#FDFCFA;color:#1B1F24;width:100%;box-sizing:border-box}.af-panel input:focus,.af-panel textarea:focus{outline:2px solid #A64B22;outline-offset:1px;border-color:#A64B22}.af-set{border:0;padding:0;margin:16px 0 14px}.af-set legend{padding:0;margin-bottom:8px}.af-chips{display:flex;flex-wrap:wrap;gap:8px}.af-other{margin-top:10px}.af-chip input{position:absolute;opacity:0;pointer-events:none}.af-chip span{display:inline-block;padding:7px 14px;border:1px solid #CFC9BD;border-radius:999px;font-size:14px;cursor:pointer;background:#fff}.af-chip input:checked+span{background:#1B1F24;color:#fff;border-color:#1B1F24}.af-chip input:focus-visible+span{outline:2px solid #A64B22;outline-offset:2px}.af-send{font:inherit;font-weight:700;font-size:16px;background:#A64B22;color:#fff;border:0;border-radius:6px;padding:12px 24px;cursor:pointer;min-height:48px}.af-send[disabled]{opacity:.6;cursor:wait}.af-alt{display:inline-flex;align-items:center;font-size:14px;color:#5A5F66;padding:0 8px}.af-msg{margin:4px 0 0;font-size:14px;min-height:1px}.af-msg.err{color:#B3261E}.af-msg.ok{color:#1E6B3A;font-weight:700}@media (max-width:560px){.af-grid{grid-template-columns:1fr}.af-panel{padding:28px 20px 24px}}body.af-lock{overflow:hidden}
 body{margin:0;background:#F6F4EF}
 a{color:#A64B22}a:hover{color:#7A3517}
 
@@ -195,7 +195,7 @@ a{color:#A64B22}a:hover{color:#7A3517}
 <li style="border: 1px solid #454B53; border-radius: 10px; padding: 22px"><span style="font-family: 'Space Grotesk', sans-serif; color: #E8956B; font-weight: 700">STEP 2</span><p style="margin: 6px 0 0; color: #FFFFFF; font-weight: 700">연구실 방문 · 면담</p><p style="margin: 4px 0 0; font-size: 14px; color: #C9C4B8">실험실과 장비를 둘러보고 관심 주제를 이야기합니다.</p></li>
 <li style="border: 1px solid #454B53; border-radius: 10px; padding: 22px"><span style="font-family: 'Space Grotesk', sans-serif; color: #E8956B; font-weight: 700">STEP 3</span><p style="margin: 6px 0 0; color: #FFFFFF; font-weight: 700">입학 · 선발</p><p style="margin: 4px 0 0; font-size: 14px; color: #C9C4B8">[과정별 입학 일정·절차 입력]</p></li>
 </ol>
-<a href="mailto:shinclusion@kitech.re.kr" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; background: #A64B22; color: #FFFFFF; text-decoration: none; padding: 14px 28px; border-radius: 6px; font-weight: 700; font-size: 17px">지원 문의 메일 보내기</a>
+<a href="mailto:shinclusion@kitech.re.kr" class="apply-open" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; background: #A64B22; color: #FFFFFF; text-decoration: none; padding: 14px 28px; border-radius: 6px; font-weight: 700; font-size: 17px">지원 문의 메일 보내기</a>
 </div>
 </section>
 
@@ -214,5 +214,59 @@ a{color:#A64B22}a:hover{color:#7A3517}
 </section>
 <footer style="border-top: 1px solid #DDD8CD"><p style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; font-size: 13px; color: #5A5F66">© 2026 HiRM Lab · High-Purity Rare Metal Materials Lab</p></footer>
 </div>
+<div id="apply" class="af-modal" role="dialog" aria-modal="true" aria-labelledby="apply-title" hidden>
+<form class="af-panel" id="apply-form" novalidate>
+<button type="button" class="af-close" aria-label="닫기">×</button>
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #A64B22">JOIN US</p>
+<h2 id="apply-title" style="margin: 4px 0 6px; font-size: 26px; font-weight: 900">지원 문의</h2>
+<p style="margin: 0 0 18px; font-size: 14px; color: #5A5F66">작성하신 내용은 신재홍 박사에게 메일로 바로 전달됩니다. <b style="color:#A64B22">*</b> 표시는 꼭 적어 주세요.</p>
+<div class="af-grid">
+<label class="af-row"><span class="af-lab">이름 <b>*</b></span><input name="이름" required autocomplete="name"></label>
+<label class="af-row"><span class="af-lab">연락처</span><input name="연락처" type="tel" autocomplete="tel" placeholder="010-0000-0000"></label>
+<label class="af-row"><span class="af-lab">메일 <b>*</b></span><input name="메일" type="email" required autocomplete="email" placeholder="name@example.com"></label>
+<label class="af-row"><span class="af-lab">본인 전공</span><input name="본인 전공" placeholder="예: 신소재공학 학부 3학년"></label>
+</div>
+<fieldset class="af-set"><legend class="af-lab">관심 분야 <span style="font-weight:400;color:#5A5F66">(여러 개 선택 가능)</span></legend>
+<div class="af-chips"><label class="af-chip"><input type="checkbox" name="관심 분야" value="희토류 용융염 전해"><span>희토류 용융염 전해</span></label><label class="af-chip"><input type="checkbox" name="관심 분야" value="폐자원 리싸이클링"><span>폐자원 리싸이클링</span></label><label class="af-chip"><input type="checkbox" name="관심 분야" value="건식 제련·정련"><span>건식 제련·정련</span></label><label class="af-chip"><input type="checkbox" name="관심 분야" value="습식·기상 공정"><span>습식·기상 공정</span></label><label class="af-chip"><input type="checkbox" name="관심 분야" value="아직 정하지 않음"><span>아직 정하지 않음</span></label></div><input name="관심 분야 기타" class="af-other" placeholder="직접 입력 (예: 이차전지 재활용, 열역학 계산)" aria-label="관심 분야 직접 입력"></fieldset>
+<fieldset class="af-set"><legend class="af-lab">문의 과정 <b>*</b></legend>
+<div class="af-chips"><label class="af-chip"><input type="radio" name="문의 과정" value="인턴과정" required><span>인턴과정</span></label><label class="af-chip"><input type="radio" name="문의 과정" value="학연과정" required><span>학연과정</span></label><label class="af-chip"><input type="radio" name="문의 과정" value="UST" required><span>UST</span></label><label class="af-chip"><input type="radio" name="문의 과정" value="포닥" required><span>포닥</span></label><label class="af-chip"><input type="radio" name="문의 과정" value="기타" required><span>기타</span></label></div></fieldset>
+<label class="af-row"><span class="af-lab">문의할 내용 <b>*</b></span><textarea name="문의 내용" rows="5" required placeholder="궁금한 점이나 지원 동기를 자유롭게 적어 주세요."></textarea></label>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<p class="af-msg" role="status" aria-live="polite"></p>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px">
+<button type="submit" class="af-send">메일 보내기</button>
+<a class="af-alt" href="mailto:shinclusion@kitech.re.kr">메일 앱으로 보내기</a>
+</div>
+</form>
+</div>
+<script>
+(function(){var m=document.getElementById('apply'),f=document.getElementById('apply-form'),msg=f.querySelector('.af-msg'),btn=f.querySelector('.af-send'),alt=f.querySelector('.af-alt'),last=null;
+var TO='shinclusion@kitech.re.kr';
+function open(e){if(e)e.preventDefault();last=document.activeElement;m.hidden=false;document.body.classList.add('af-lock');f.querySelector('input[name="이름"]').focus();}
+function close(){m.hidden=true;document.body.classList.remove('af-lock');if(last)last.focus();}
+function data(){var d={};['이름','연락처','메일','본인 전공','문의 내용'].forEach(function(k){d[k]=(f.elements[k].value||'').trim();});
+d['관심 분야']=[].slice.call(f.querySelectorAll('input[name="관심 분야"]:checked')).map(function(x){return x.value}).concat((f.elements['관심 분야 기타'].value||'').trim()?[f.elements['관심 분야 기타'].value.trim()]:[]).join(', ');
+var t=f.querySelector('input[name="문의 과정"]:checked');d['문의 과정']=t?t.value:'';return d;}
+function body(d){return ['이름: '+d['이름'],'연락처: '+d['연락처'],'메일: '+d['메일'],'관심 분야: '+d['관심 분야'],'본인 전공: '+d['본인 전공'],'문의 과정: '+d['문의 과정'],'','문의할 내용:',d['문의 내용']].join('\n');}
+function subj(d){return '[HiRM Lab 지원 문의] '+(d['문의 과정']||'')+' - '+(d['이름']||'');}
+function mailto(d){return 'mailto:'+TO+'?subject='+encodeURIComponent(subj(d))+'&body='+encodeURIComponent(body(d));}
+alt.addEventListener('click',function(){alt.href=mailto(data());});
+document.querySelectorAll('.apply-open').forEach(function(a){a.addEventListener('click',open);});
+m.addEventListener('click',function(e){if(e.target===m||e.target.classList.contains('af-close'))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close();});
+if(location.hash==='#apply')open();
+f.addEventListener('submit',function(e){e.preventDefault();var d=data();msg.className='af-msg';
+if(!d['이름']||!d['메일']||!d['문의 과정']||!d['문의 내용']){msg.className='af-msg err';msg.textContent='이름, 메일, 문의 과정, 문의할 내용을 적어 주세요.';return;}
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d['메일'])){msg.className='af-msg err';msg.textContent='메일 주소를 다시 확인해 주세요.';return;}
+if(f.elements['_honey'].value)return;
+btn.disabled=true;btn.textContent='보내는 중…';
+var p=Object.assign({},d,{_subject:subj(d),_replyto:d['메일'],_template:'table',_captcha:'false'});
+fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(p)})
+.then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw 0;});})
+.then(function(){msg.className='af-msg ok';msg.textContent='문의가 전송되었습니다. 확인 후 적어 주신 메일로 회신드리겠습니다.';f.reset();btn.textContent='보냄';setTimeout(function(){btn.disabled=false;btn.textContent='메일 보내기';},4000);})
+.catch(function(){btn.disabled=false;btn.textContent='메일 보내기';msg.className='af-msg err';msg.innerHTML='전송에 실패했습니다. <a href="'+mailto(d)+'">메일 앱으로 보내기</a>를 눌러 주세요.';});
+});
+})();
+</script>
 </body>
 </html>

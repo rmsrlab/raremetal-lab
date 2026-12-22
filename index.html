@@ -66,7 +66,7 @@ a{color:#A64B22}a:hover{color:#7A3517}
 <div class="ia-skip">로고를 누르면 메인 페이지로 들어갑니다 <span class="ia-arrow">→</span></div>
 </div>
 <script>
-(function(){var el=document.getElementById('intro');var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;var internal=location.hash==='#home';try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&location.protocol!=='file:')internal=true;}catch(e){}if(internal&&history.replaceState&&location.hash==='#home')history.replaceState(null,'',location.pathname+location.search);if(rm||internal){el.parentNode.removeChild(el);return;}
+(function(){var el=document.getElementById('intro');var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;var internal=!!location.hash;try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&location.protocol!=='file:')internal=true;}catch(e){}if(internal&&history.replaceState&&location.hash==='#home')history.replaceState(null,'',location.pathname+location.search);if(rm||internal){el.parentNode.removeChild(el);return;}
 el.style.display='flex';document.documentElement.style.overflow='hidden';
 var done=false;function end(){if(done)return;done=true;el.classList.add('ia-out');document.documentElement.style.overflow='';setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},700);}
 el.addEventListener('click',end);document.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '||e.key==='Escape')end();});})();
@@ -338,9 +338,12 @@ if(f.elements['_honey'].value)return;
 btn.disabled=true;btn.textContent='보내는 중…';
 var p=Object.assign({},d,{_subject:subj(d),_replyto:d['메일'],_template:'table',_captcha:'false'});
 fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(p)})
-.then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw 0;});})
+.then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok||String(j.success)!=='true'){var er=new Error(j.message||('HTTP '+r.status));er.server=true;throw er;}});})
 .then(function(){msg.className='af-msg ok';msg.textContent='문의가 전송되었습니다. 확인 후 적어 주신 메일로 회신드리겠습니다.';f.reset();btn.textContent='보냄';setTimeout(function(){btn.disabled=false;btn.textContent='메일 보내기';},4000);})
-.catch(function(){btn.disabled=false;btn.textContent='메일 보내기';msg.className='af-msg err';msg.innerHTML='전송에 실패했습니다. <a href="'+mailto(d)+'">메일 앱으로 보내기</a>를 눌러 주세요.';});
+.catch(function(er){btn.disabled=false;btn.textContent='메일 보내기';msg.className='af-msg err';
+var why='';if(er&&er.server){why=/activ/i.test(er.message)?' (폼 활성화가 아직 안 되었습니다. 관리자 메일함의 FormSubmit 활성화 메일을 확인해 주세요.)':' ('+er.message+')';}
+else{why=/github\.io$/.test(location.hostname)?' (네트워크 오류)':' (미리보기·로컬 파일에서는 전송이 막혀 있습니다. 실제 홈페이지 주소에서 시도해 주세요.)';}
+msg.innerHTML='전송에 실패했습니다'+why+' <a href="'+mailto(d)+'">메일 앱으로 보내기</a>를 눌러 주세요.';});
 });
 })();
 </script>
@@ -371,7 +374,7 @@ pop.addEventListener('click',function(e){if(e.target===pop)close();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden)close();});
 pop.querySelector('.rp-go').addEventListener('click',function(e){var t=document.querySelector('.apply-open');if(t){e.preventDefault();pop.hidden=true;t.click();}else pop.hidden=true;});
 pop.querySelector('.rp-more').addEventListener('click',function(){pop.hidden=true;});
-function start(){setTimeout(open,350);}
+function start(){if(location.hash==='#apply'||location.hash==='#join')return;setTimeout(open,350);}
 var intro=document.getElementById('intro');
 if(intro&&intro.parentNode){var mo=new MutationObserver(function(){if(!document.getElementById('intro')){mo.disconnect();start();}});mo.observe(intro.parentNode,{childList:true});}
 else start();})();
